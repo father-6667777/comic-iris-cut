@@ -1,0 +1,4 @@
+interface:
+  display_name: "美漫瞳孔转场"
+  short_description: "按五张人物画稿制作美漫卡点短片，校准眼球运动与眨眼转场"
+  default_prompt: "使用 $comic-iris-cut 把我的五张人物画稿做成瞳孔对齐的竖版短片。"

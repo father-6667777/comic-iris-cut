@@ -1,0 +1,10 @@
+comic-review/index.html
+photos/
+__pycache__/
+*.pyc
+.venv/
+.env*
+*.wav
+*.mp4
+!CS2-TOP5-v4.mp4
+!CS2-TOP5-v4-silent.mp4
